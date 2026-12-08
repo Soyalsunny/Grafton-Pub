@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Grafton Grub serves burgers, loaded fries, rotisserie chicken, rice bowls, wraps, bites and more at Liffey Valley, Dublin 22.">
+  <meta property="og:title" content="Grafton Grub | Grill, crunch, comfort">
+  <meta property="og:description" content="Big flavour, proper comfort food. Find Grafton Grub at Liffey Valley, Dublin 22.">
+  <meta property="og:type" content="website">
+  <title>Grafton Grub | Grill, crunch, comfort</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="grill.css">
+  <script src="menu-data.js" defer></script>
+  <script src="grill.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="Grafton Grub home"><span class="brand-symbol" aria-hidden="true">G</span><span>GRAFTON <b>GRUB</b></span></a>
+    <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#menu">Menu</a><a href="#favourites">Favourites</a><a href="#find-us">Find us</a>
+      <a class="nav-button" href="#menu">Explore the menu <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> LIFFEY VALLEY · DUBLIN 22</p>
+        <h1 id="hero-title"><span>GRAFTON</span><em>GRUB.</em></h1>
+        <p class="hero-promise">GRILL <i>✳</i> CRUNCH <i>✳</i> COMFORT</p>
+        <p class="hero-lede">Big flavour. Proper comfort food.<br>Made for the hungry and the hard-to-impress.</p>
+        <div class="hero-actions"><a class="button button-hot" href="#menu">Dig into the menu <span aria-hidden="true">↓</span></a><a class="location-link" href="#find-us">Find Grafton Grub <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-tags" aria-label="Food highlights"><span>BURGERS</span><i>✳</i><span>ROTISSERIE</span><i>✳</i><span>LOADED FRIES</span></div>
+      </div>
+      <div class="hero-art"><img src="assets/hero-grill.svg" alt="Original illustration of a stacked burger, fries and dipping sauce" fetchpriority="high"><span class="art-sticker">GOOD<br>MOOD<br>FOOD</span></div>
+      <div class="hero-index" aria-hidden="true">01 — MADE TO HIT THE SPOT</div>
+    </section>
+
+    <div class="brand-ribbon" aria-label="Grafton Grub — Grill, crunch, comfort">
+      <div class="ribbon-track" aria-hidden="true"><span>GRAFTON GRUB</span><i>✳</i><span>GRILL · CRUNCH · COMFORT</span><i>✳</i><span>GRAFTON GRUB</span><i>✳</i><span>GRILL · CRUNCH · COMFORT</span><i>✳</i></div>
+    </div>
+
+    <section class="intro-band" aria-label="Our food">
+      <div class="intro-heading"><p class="eyebrow eyebrow-dark">COME WITH AN APPETITE</p><h2>Big plates.<br><em>Bigger flavour.</em></h2></div>
+      <div class="intro-description"><p>From a Grafton Hero stacked your way to rotisserie chicken, loaded fries and rice bowls — find your new go-to in a menu built around serious comfort food.</p><a class="underlined-link" href="#menu">See the full menu <span aria-hidden="true">↓</span></a></div>
+      <div class="food-highlights" id="favourites">
+        <a class="highlight-card highlight-chicken" href="#menu" data-menu-category="Grafton Fried Chicken &amp; Sharing Boxes" aria-label="Browse chicken and sharing boxes">
+          <img src="assets/chicken-box.svg" alt="Original illustration of Grafton-style chicken and a sharing box" loading="lazy">
+          <span class="highlight-arrow" aria-hidden="true">↗</span>
+          <div><span>01 / THE CROWD-PLEASER</span><h3>Chicken &amp; sharing boxes</h3></div>
+        </a>
+        <a class="highlight-card highlight-fries" href="#menu" data-menu-category="Bites &amp; Sides" aria-label="Browse bites and sides">
+          <img src="assets/fries.svg" alt="Original illustration of loaded fries with melted cheese" loading="lazy">
+          <span class="highlight-arrow" aria-hidden="true">↗</span>
+          <div><span>02 / CRUNCH TIME</span><h3>Bites &amp; sides</h3></div>
+        </a>
+        <a class="highlight-card highlight-bowl" href="#menu" data-menu-category="Grafton Rice Bowls, Shawarma &amp; Sizzler" aria-label="Browse rice bowls, shawarma and sizzler">
+          <img src="assets/rice-bowl.svg" alt="Original illustration of a chicken rice bowl" loading="lazy">
+          <span class="highlight-arrow" aria-hidden="true">↗</span>
+          <div><span>03 / BOWL GOALS</span><h3>Rice bowls &amp; shawarma</h3></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="menu-heading">
+        <div><p class="eyebrow">THE GRAFTON GRUB MENU</p><h2 id="menu-title">Pick your<br><em>kind of hungry.</em></h2></div>
+        <p class="menu-intro">Browse the full menu, search for a favourite, or filter by category. Prices are shown in euro.</p>
+      </div>
+      <div class="menu-controls">
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><span class="visually-hidden">Search menu</span><input id="menu-search" type="search" placeholder="Search dishes or ingredients…" autocomplete="off"></label>
+        <div class="category-filters" id="category-filters" role="group" aria-label="Filter menu by category"></div>
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="menu-list" id="menu-list" aria-live="polite"></div>
+      <noscript><p class="noscript-note">Turn on JavaScript in your browser to browse the full menu.</p></noscript>
+      <p class="menu-footnote">Menu and prices supplied by Grafton Grub. Items and availability may change.</p>
+    </section>
+
+    <section class="find-section" id="find-us">
+      <div class="find-art"><img src="assets/chicken-box.svg" alt="Original illustration of a chicken sharing box" loading="lazy"><span class="find-stamp" aria-hidden="true">GOOD<br>FOOD<br>GOOD MOOD</span></div>
+      <div class="find-copy"><p class="eyebrow">DROP BY FOR A BITE</p><h2>Your next<br><em>good feed.</em></h2><p class="find-address">Liffey Valley Complex<br>Fonthill Rd, Clondalkin<br>Dublin 22, D22 A7X6</p><a class="button button-hot" href="https://www.google.com/maps/search/?api=1&query=Liffey+Valley+Complex%2C+Fonthill+Rd%2C+Clondalkin%2C+Dublin+22%2C+D22+A7X6" target="_blank" rel="noopener noreferrer">Get directions <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">G</span><span>GRAFTON <b>GRUB</b></span></a><p>Big flavour lives here.<br>Liffey Valley · Dublin 22</p><div class="footer-bottom"><span>© <span id="year"></span> Grafton Grub</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
